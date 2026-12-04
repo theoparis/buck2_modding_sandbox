@@ -9,35 +9,35 @@ export_file(
 )
 
 minecraft_version(
-    name = "26.3-pre-3",
+    name = "26.3",
     version_manifest = ":version_manifest_v2.json",
-    requested_version = "26.3-pre-3",
+    requested_version = "26.3",
     visibility = ["PUBLIC"],
 )
 
 minecraft_assets(
-    name = "26.3-pre-3-assets",
-    minecraft_version = ":26.3-pre-3",
+    name = "26.3-assets",
+    minecraft_version = ":26.3",
     visibility = ["PUBLIC"],
 )
 
 minecraft_merged_jar(
-    name = "26.3-pre-3-merged",
-    minecraft_version = ":26.3-pre-3",
+    name = "26.3-merged",
+    minecraft_version = ":26.3",
     visibility = ["PUBLIC"],
 )
 
 fabric_loader(
     name = "fabric-loader",
-    version = "0.19.5",
-    sha1 = "ff9e65cffca4a67f31523e1807fe0855940fcbfa",
+    version = "0.20.1",
+    sha1 = "7c7f9831e9f27b303d5d08decb5f4258a9f03296",
     visibility = ["PUBLIC"],
 )
 
 fabric_api(
     name = "fabric-api",
-    version = "0.160.2+26.3",
-    sha1 = "cab68347323dae750347aa5f18e404fefcbdf47b",
+    version = "0.167.0+26.3",
+    sha1 = "5784ccebbac7ad1729da9c4f7207d2f2e96e73ee",
     visibility = ["PUBLIC"],
 )
 
